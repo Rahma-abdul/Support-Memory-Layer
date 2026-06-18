@@ -30,7 +30,7 @@ app.post("/ingest", async (req, res) => {
 
 app.post("/ingest/batch", async (req, res) => {
     // Replay all events 
-    const filePath = path.join(ROOT, "../data/events.json");
+    const filePath = path.join(ROOT, "data/events.json");
 
     const events = JSON.parse(fs.readFileSync(filePath, "utf-8"));
 
@@ -48,7 +48,7 @@ app.get("/memory/:id", (req, res) => {
     // Current memory state
     const entityId = req.params.id;
 
-    const memoryPath = path.join(ROOT, "../data/memory-data.json");
+    const memoryPath = path.join(ROOT, "data/memory-data.json");
 
     const memory = JSON.parse(fs.readFileSync(memoryPath, "utf-8"));
 
@@ -57,7 +57,7 @@ app.get("/memory/:id", (req, res) => {
 
 
 app.get("/facts", (req,res) => {
-    factsPath = path.join(ROOT, "../data/facts.json");
+    factsPath = path.join(ROOT, "data/facts.json");
 
     const facts = JSON.parse(fs.readFileSync(factsPath , "utf-8"));
 
@@ -66,7 +66,7 @@ app.get("/facts", (req,res) => {
 });
 
 app.get("/conflicts", (req,res) => {
-    factsPath = path.join(ROOT, "../data/conflicts.json");
+    conflictPath = path.join(ROOT, "data/conflicts.json");
 
     const conflicts = JSON.parse(fs.readFileSync(conflictPath , "utf-8"));
 

@@ -10,8 +10,8 @@ function loadJSON(path) {
 }
 
 router.get("/:entity_id", (req, res) => {
-    const ROOT = path.join(__dirname, "..");
-    const memory = loadJSON(path.join(ROOT, "../data/memory-data.json"));
+    const ROOT = path.join(__dirname, "..", "..");
+    const memory = loadJSON(path.join(ROOT, "data/memory-data.json"));
 
     const entity = memory.find(
         (m) => m.entity_id === req.params.entity_id

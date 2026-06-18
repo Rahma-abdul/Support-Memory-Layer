@@ -3,8 +3,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..");
-const facts_path = path.join(ROOT, "../data/facts.json");
+const ROOT = path.join(__dirname, "..", "..");
+const facts_path = path.join(ROOT, "data/facts.json");
 
 function loadFacts() {
     if (!fs.existsSync(facts_path)) return [];
