@@ -3,7 +3,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const facts_path = "data/facts.json";
+const ROOT = path.join(__dirname, "..");
+const facts_path = path.join(ROOT, "../data/facts.json");
 
 function loadFacts() {
     if (!fs.existsSync(facts_path)) return [];
@@ -13,6 +14,10 @@ function loadFacts() {
 
 async function checkContradictions(newFacts) {
     // compare new facts vs old facts in memory
+
+    if (!Array.isArray(newFacts)) {
+    return { issues: [] };
+  }
 
     const allFacts = loadFacts();
     

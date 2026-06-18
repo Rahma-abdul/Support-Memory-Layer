@@ -7,9 +7,11 @@
 const fs = require("fs");
 const path = require("path");
 
-const facts_path = "data/facts.json"
-const memory_path = "data/memory-data.json";
-const conflicts_path = "data/conflict.json";
+const ROOT = path.join(__dirname, "..");
+
+const facts_path = path.join(ROOT, "../data/facts.json");
+const memory_path = path.join(ROOT, "../data/memory-data.json");
+const conflicts_path = path.join(ROOT, "../data/conflicts.json");
 
 
 function loadJSON(filePath) {

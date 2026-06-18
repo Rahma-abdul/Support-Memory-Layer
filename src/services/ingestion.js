@@ -58,14 +58,26 @@ async function ingestEvent(event) {
     // 2) Extract facts
     const facts = await extractFacts(event);
 
+    // console.log("facts:", facts);
+    // console.log("type:", typeof facts, Array.isArray(facts));
+    // if (!Array.isArray(facts)) {
+    // throw new Error("extractFacts did not return array");
+    // }
+
     // 3) Resolve identity 
     const identities = await resolveIdentity(facts);
-
+    
     // 4) Contradiction detection
     const checked = await checkContradictions(identities);
 
+    // console.log("identities:", identities);
+    // console.log("checked:", checked);
+    const factsToStore = Array.isArray(checked)
+        ? checked
+        : checked.issues; 
+
     // 5) Store in Memory
-    const stored = await memoryStore.storeFacts(checked);
+    const stored = await memoryStore.storeFacts(factsToStore);
 
     const rebuild_memory = await memoryStore.rebuild(event.entity_id);
 
