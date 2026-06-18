@@ -72,12 +72,9 @@ async function ingestEvent(event) {
 
     // console.log("identities:", identities);
     // console.log("checked:", checked);
-    const factsToStore = Array.isArray(checked)
-        ? checked
-        : checked.issues; 
 
     // 5) Store in Memory
-    const stored = await memoryStore.storeFacts(factsToStore);
+    const stored = await memoryStore.storeFacts(facts);
 
     const rebuild_memory = await memoryStore.rebuild(event.entity_id);
 

@@ -11,91 +11,361 @@
   },
   {
     "entity_id": "policy_nova_995_privacy",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.417Z",
+    "memory": {
+      "scope_account_id": {
+        "value": "acct_nova_995",
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T09:20:00Z",
+        "source": "contract"
+      },
+      "no_training": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T09:20:00Z",
+        "source": "contract"
+      },
+      "no_cross_account_analytics": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T09:20:00Z",
+        "source": "contract"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.879Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 3,
+      "keys": [
+        "scope_account_id",
+        "no_training",
+        "no_cross_account_analytics"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "acct_delta_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.418Z",
+    "memory": {
+      "account_name": {
+        "value": "Delta Stores",
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T10:05:00Z",
+        "source": "chat"
+      },
+      "unverified_policy_guess": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T10:05:00Z",
+        "source": "chat"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.881Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 2,
+      "keys": [
+        "account_name",
+        "unverified_policy_guess"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "contact_mona_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.419Z",
+    "memory": {
+      "contact_name": {
+        "value": "Mona Salem",
+        "confidence": 0.8,
+        "updated_at": "2026-04-01T09:07:00Z",
+        "source": "agent_note"
+      },
+      "preference": {
+        "value": "email_only_except_p1",
+        "confidence": 0.8,
+        "updated_at": "2026-04-06T12:40:00Z",
+        "source": "email"
+      },
+      "account_id": {
+        "value": "acct_helios_995",
+        "confidence": 0.8,
+        "updated_at": "2026-04-01T09:07:00Z",
+        "source": "agent_note"
+      },
+      "supersedes": {
+        "value": "WhatsApp preference",
+        "confidence": 0.8,
+        "updated_at": "2026-04-06T12:40:00Z",
+        "source": "email"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.883Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 4,
+      "keys": [
+        "contact_name",
+        "preference",
+        "account_id",
+        "supersedes"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "contact_m_salem_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.420Z",
+    "memory": {
+      "phone": {
+        "value": "+20 10 5555 0142",
+        "confidence": 0.8,
+        "updated_at": "2026-04-06T13:10:00Z",
+        "source": "crm"
+      },
+      "email": {
+        "value": "m.salem-assistant@example.test",
+        "confidence": 0.8,
+        "updated_at": "2026-04-06T13:10:00Z",
+        "source": "crm"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.884Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 2,
+      "keys": [
+        "phone",
+        "email"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "contact_omar_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.421Z",
+    "memory": {
+      "phone": {
+        "value": "+20 10 5555 0142",
+        "confidence": 0.8,
+        "updated_at": "2026-04-07T15:55:00Z",
+        "source": "email"
+      },
+      "warning": {
+        "value": "shared_phone_ambiguous",
+        "confidence": 0.8,
+        "updated_at": "2026-04-07T15:55:00Z",
+        "source": "email"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.885Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 2,
+      "keys": [
+        "phone",
+        "warning"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "ticket_n_995_security",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.422Z",
+    "memory": {
+      "priority": {
+        "value": "P2",
+        "confidence": 0.8,
+        "updated_at": "2026-04-08T09:00:00Z",
+        "source": "agent_note"
+      },
+      "topic": {
+        "value": "patient_data_exports",
+        "confidence": 0.8,
+        "updated_at": "2026-04-08T09:00:00Z",
+        "source": "agent_note"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.887Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 2,
+      "keys": [
+        "priority",
+        "topic"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "acct_nova_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.423Z",
+    "memory": {
+      "account_name": {
+        "value": "Nova Clinic",
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T08:30:00Z",
+        "source": "agent_note"
+      },
+      "policy_hint": {
+        "value": "no_training",
+        "confidence": 0.8,
+        "updated_at": "2026-04-05T08:30:00Z",
+        "source": "agent_note"
+      },
+      "plan": {
+        "value": "Business",
+        "confidence": 0.8,
+        "updated_at": "2026-04-08T10:30:00Z",
+        "source": "contract"
+      },
+      "standard_response": {
+        "value": "next_business_day",
+        "confidence": 0.8,
+        "updated_at": "2026-04-08T10:30:00Z",
+        "source": "contract"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.888Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 4,
+      "keys": [
+        "account_name",
+        "policy_hint",
+        "plan",
+        "standard_response"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "ticket_h_995_p1",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.425Z",
+    "memory": {
+      "priority": {
+        "value": "P1",
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T10:01:00Z",
+        "source": "chat"
+      },
+      "symptom": {
+        "value": "dashboard_down",
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T10:00:00Z",
+        "source": "chat"
+      },
+      "possible_duplicate_of": {
+        "value": "evt-1004",
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T10:01:00Z",
+        "source": "chat"
+      },
+      "affected_seats": {
+        "value": 48,
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T10:32:00Z",
+        "source": "email"
+      },
+      "correction": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T10:32:00Z",
+        "source": "email"
+      },
+      "retry_of": {
+        "value": "evt-1004",
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T11:00:00Z",
+        "source": "system"
+      },
+      "same_body": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-04T11:00:00Z",
+        "source": "system"
+      },
+      "status": {
+        "value": "resolved",
+        "confidence": 0.8,
+        "updated_at": "2026-04-10T11:00:00Z",
+        "source": "system"
+      },
+      "root_cause": {
+        "value": "cache_invalidation",
+        "confidence": 0.8,
+        "updated_at": "2026-04-10T11:00:00Z",
+        "source": "system"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.891Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 9,
+      "keys": [
+        "priority",
+        "symptom",
+        "possible_duplicate_of",
+        "affected_seats",
+        "correction",
+        "retry_of",
+        "same_body",
+        "status",
+        "root_cause"
+      ],
       "note": "auto-generated summary"
     }
   },
   {
     "entity_id": "acct_helios_995",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.426Z",
+    "memory": {
+      "account_name": {
+        "value": "Helios Apps",
+        "confidence": 0.8,
+        "updated_at": "2026-04-01T09:00:00Z",
+        "source": "crm"
+      },
+      "plan": {
+        "value": "Starter",
+        "confidence": 0.8,
+        "updated_at": "2026-04-09T16:20:00Z",
+        "source": "agent_note"
+      },
+      "region": {
+        "value": "Cairo",
+        "confidence": 0.8,
+        "updated_at": "2026-04-01T09:00:00Z",
+        "source": "crm"
+      },
+      "p1_response_hours": {
+        "value": 2,
+        "confidence": 0.8,
+        "updated_at": "2026-04-02T13:12:00Z",
+        "source": "contract"
+      },
+      "phone_escalation": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-02T13:12:00Z",
+        "source": "contract"
+      },
+      "old_fact": {
+        "value": true,
+        "confidence": 0.8,
+        "updated_at": "2026-04-09T16:20:00Z",
+        "source": "agent_note"
+      },
+      "preference": {
+        "value": "finance_dashboard_uptime",
+        "confidence": 0.8,
+        "updated_at": "2026-04-10T11:10:00Z",
+        "source": "email"
+      },
+      "requested_artifact": {
+        "value": "postmortem",
+        "confidence": 0.8,
+        "updated_at": "2026-04-10T11:10:00Z",
+        "source": "email"
+      }
+    },
+    "updated_at": "2026-06-18T16:43:22.892Z",
     "summary": {
-      "total_fields": 0,
-      "keys": [],
+      "total_fields": 8,
+      "keys": [
+        "account_name",
+        "plan",
+        "region",
+        "p1_response_hours",
+        "phone_escalation",
+        "old_fact",
+        "preference",
+        "requested_artifact"
+      ],
       "note": "auto-generated summary"
     }
   }
