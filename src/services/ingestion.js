@@ -69,7 +69,6 @@ async function ingestEvent(event) {
     
     // 4) Contradiction detection
     const checked = await checkContradictions(identities);
-
     // console.log("identities:", identities);
     // console.log("checked:", checked);
 

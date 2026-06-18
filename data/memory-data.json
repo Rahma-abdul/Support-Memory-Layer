@@ -1,15 +1,5 @@
 [
   {
-    "entity_id": "ticket_h_995_billing",
-    "memory": {},
-    "updated_at": "2026-06-18T16:40:43.414Z",
-    "summary": {
-      "total_fields": 0,
-      "keys": [],
-      "note": "auto-generated summary"
-    }
-  },
-  {
     "entity_id": "policy_nova_995_privacy",
     "memory": {
       "scope_account_id": {
@@ -31,7 +21,7 @@
         "source": "contract"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.879Z",
+    "updated_at": "2026-06-18T16:48:16.683Z",
     "summary": {
       "total_fields": 3,
       "keys": [
@@ -58,7 +48,7 @@
         "source": "chat"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.881Z",
+    "updated_at": "2026-06-18T16:48:16.685Z",
     "summary": {
       "total_fields": 2,
       "keys": [
@@ -96,7 +86,7 @@
         "source": "email"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.883Z",
+    "updated_at": "2026-06-18T16:48:16.687Z",
     "summary": {
       "total_fields": 4,
       "keys": [
@@ -124,7 +114,7 @@
         "source": "crm"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.884Z",
+    "updated_at": "2026-06-18T16:48:16.688Z",
     "summary": {
       "total_fields": 2,
       "keys": [
@@ -150,7 +140,7 @@
         "source": "email"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.885Z",
+    "updated_at": "2026-06-18T16:48:16.690Z",
     "summary": {
       "total_fields": 2,
       "keys": [
@@ -176,7 +166,7 @@
         "source": "agent_note"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.887Z",
+    "updated_at": "2026-06-18T16:48:16.691Z",
     "summary": {
       "total_fields": 2,
       "keys": [
@@ -214,7 +204,7 @@
         "source": "contract"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.888Z",
+    "updated_at": "2026-06-18T16:48:16.692Z",
     "summary": {
       "total_fields": 4,
       "keys": [
@@ -284,7 +274,7 @@
         "source": "system"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.891Z",
+    "updated_at": "2026-06-18T16:48:16.695Z",
     "summary": {
       "total_fields": 9,
       "keys": [
@@ -353,7 +343,7 @@
         "source": "email"
       }
     },
-    "updated_at": "2026-06-18T16:43:22.892Z",
+    "updated_at": "2026-06-18T16:48:16.697Z",
     "summary": {
       "total_fields": 8,
       "keys": [
